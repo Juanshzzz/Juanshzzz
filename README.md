@@ -4,7 +4,7 @@
 
 ###
 
-<p align="left">Eu sou Juan, estudante de Análise e Desenvolvimento de Sistemas. Meu aprendizado é focado na prática. Gosto de criar projetos pequenos e funcionais para consolidar o conhecimento, pois sou o tipo de desenvolvedor que precisa entender como o código funciona de verdade, e não só na teoria. Meu objetivo é sempre melhorar o que faço hoje e evoluir minhas habilidades a cada novo desafio.</p>
+<p align="left">Eu sou Juan, estudante de Ciência da Computação. Meu aprendizado é focado na prática. Gosto de criar projetos pequenos e funcionais para consolidar o conhecimento, pois sou o tipo de desenvolvedor que precisa entender como o código funciona de verdade, e não só na teoria. Meu objetivo é sempre melhorar o que faço hoje e evoluir minhas habilidades a cada novo desafio.</p>
 
 ###
 
@@ -12,7 +12,7 @@
 
 ###
 
-<p align="left">💾 Desenvolvendo desde 2023<br>🎓 Tecnólogo em Análise e Desenvolvimento de Sistemas<br>📂 Trabalhando em projetos com ScriptCase</p>
+<p align="left">💾 Desenvolvendo desde 2023<br>🎓Ciência da Computação<br>📂 Trabalhando em projetos com Claude</p>
 
 ###
 
